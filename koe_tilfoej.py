@@ -12,7 +12,7 @@ assert 0 < len(titel) <= 100 and not set("<>") & set(titel + b), "titel eller te
 q = json.load(open("koe.json", encoding="utf-8"))
 assert all(v["id"] != vid and v["titel"] != titel for v in q["videoer"]), "ligger allerede i køen"
 dag = lambda x: datetime.datetime.fromisoformat(x.replace("Z", "+00:00")).astimezone().date()
-maks = {"UChn8HmRgbMCmX-UFlHXereA": 3}.get(kanal, 1)  # YellToast (klip) må få tre om dagen
+maks = {"UChn8HmRgbMCmX-UFlHXereA": 10}.get(kanal, 1)  # YellToast (klip) må få ti om dagen
 assert sum(v["kanal"] == kanal and dag(v["offentlig"]) == t.astimezone().date() for v in q["videoer"]) < maks, "kanalen har allerede fået sine videoer den dag"
 q["videoer"].append(dict(id=vid, kanal=kanal, titel=titel, beskrivelse=b, kategori=kategori,
     offentlig=t.astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
