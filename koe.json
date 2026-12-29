@@ -180,6 +180,15 @@
    "kategori": "15",
    "offentlig": "2026-12-30T14:00:00Z",
    "sha256": "bac83b4de00a8540346630b3e3bfe78d486f095b3caa3dfaaa649815b5d854dd"
+  },
+  {
+   "id": "trending_qr_torn",
+   "kanal": "UCNjPlGAmPvmyVEdrUr-Ofkw",
+   "titel": "This Torn QR Code Still Works",
+   "beskrivelse": "This QR code is torn, muddy and wearing a sticker, and it still scans. Pause and try it: it holds only the words IT STILL WORKS, no link.\n\nSources: AIST Synthesiology (paper by the QR code's developer), Japan Patent Office, XenoSpectrum, GIGAZINE.\n\n#qrcode #howitworks #shorts",
+   "kategori": "27",
+   "offentlig": "2026-12-29T19:30:00Z",
+   "sha256": "c4cfed940ddfb5ccef990f2970d90f57efb7672cbc97a7171fc2fc9609cb05e8"
   }
  ]
 }
