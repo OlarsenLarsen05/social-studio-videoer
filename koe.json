@@ -378,6 +378,24 @@
    "kategori": "27",
    "offentlig": "2026-12-30T14:30:00Z",
    "sha256": "127560cb018d15c1741a33c10c1a1ef1d5e59bda4ad5567cdf571ea7373fa851"
+  },
+  {
+   "id": "psychology_stroop",
+   "kanal": "UCb52JMkPLBiPfpMlsuutw-Q",
+   "titel": "Say the Color, Not the Word",
+   "beskrivelse": "Test Your Brain, episode 1. Say the color, not the word. In 1935, John Ridley Stroop timed 100 students: naming 100 colored squares took about 63 seconds, but naming the colors of 100 clashing words took about 110. That is 74 percent longer.\n\nThe small print: the words and colors here are our own, not the original test cards. The reading test, where the wrong color added only 2.3 seconds per 100 words, was done with 70 other students. In the 1966 study, the effect was minimal in first grade and strongest in second and third grade. This is a game, not a test of your health.\n\nSources: Stroop, Journal of Experimental Psychology (1935). MacLeod, Psychological Bulletin (1991). American Psychological Association. LEAD, University of Burgundy.\n\nNext in Test Your Brain: which line is longer?\n\n#psychology #stroop #shorts",
+   "kategori": "27",
+   "offentlig": "2026-12-30T14:30:00Z",
+   "sha256": "6fd6466bd7d4f012e408c00e0eaac35f4ae414c3366054c6471c20d460ced96f"
+  },
+  {
+   "id": "trending_captcha_books",
+   "kanal": "UCNjPlGAmPvmyVEdrUr-Ofkw",
+   "titel": "How Robot Tests Helped Save Old Books",
+   "beskrivelse": "Internet Mysteries, episode 3. How did robot tests help save old books? Many of those squiggly tests, called reCAPTCHA, showed two words. One was a check. The other came from an old book or newspaper, and the computer could not read it. In about a year, people typed over 440 million words, roughly 17,600 books' worth.\n\nThe small print: this was reCAPTCHA in its early years. Other squiggly tests only checked that you were human. The 99.1 percent and 83.5 percent come from one test on 50 scanned newspaper articles. \"Saved\" here means turned into searchable digital text. The words and the page shown are our own examples.\n\nSources: von Ahn et al., Science (2008). NPR. Carnegie Mellon University via Phys.org.\n\nNext in Internet Mysteries: what did the first spam email sell?\n\n#captcha #internethistory #shorts",
+   "kategori": "27",
+   "offentlig": "2026-12-31T14:00:00Z",
+   "sha256": "2a788301a6374ffa1088e549c2c764a7206aedac9f924fcaf74ef165e572977a"
   }
  ]
 }
